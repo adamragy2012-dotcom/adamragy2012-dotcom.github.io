@@ -263,18 +263,17 @@ footer{padding:20px 22px 50px;font-size:11px;line-height:1.5;color:rgba(247,243,
 <div class="band" aria-hidden="true"><div class="run rev" style="--dur:30s"><span class="fill">Pack light <i class="star"></i></span><span class="ghost">Swim first <i class="star"></i></span><span class="fill">Pack light <i class="star"></i></span><span class="ghost">Swim first <i class="star"></i></span></div></div>
 
 <section class="sleep">
-  <h2>Sleepover<span>Optional. If you want to stay the night after cake, there's room in a 2-bedroom apartment at FIVE.</span></h2>
+  <h2>Sleepover<span>Optional: stay the night after cake and keep the party going.</span></h2>
   <div class="sl-pics">
-    <div class="s1"><img loading="lazy" src="https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2024/06/01-2BSA-SV-768x512.jpg" alt="Apartment terrace at FIVE facing the Dubai Marina skyline"></div>
-    <div class="s2"><img loading="lazy" src="https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2024/06/02-2BSA-SV-768x512.jpg" alt="Apartment living room at FIVE"></div>
+    <div class="s1"><img loading="lazy" src="https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2024/06/01-2BSA-SV-768x512.jpg" alt="Terrace facing the Dubai Marina skyline"></div>
+    <div class="s2"><img loading="lazy" src="https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2024/06/02-2BSA-SV-768x512.jpg" alt="Living room"></div>
   </div>
   <dl class="sl-meta">
-    <div><dt>Room</dt><dd>2-bedroom apartment</dd></div>
     <div><dt>When</dt><dd>After cake, Sunday night</dd></div>
     <div><dt>Bring</dt><dd>Overnight bag</dd></div>
   </dl>
   <a class="btn sun" id="sleep-wa">I'm in for the sleepover<span class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h12M13 6l6 6-6 6" stroke="#FF6A3D" stroke-width="2.4" fill="none"/></svg></span></a>
-  <p class="sl-note">Totally optional. Just let Adam know so we can plan beds.</p>
+  <p class="sl-note">Let Adam know so we can plan beds.</p>
 </section>
 
 <section class="bring">
@@ -318,7 +317,7 @@ document.getElementById("bring").innerHTML=CONFIG.bring.map((t,i)=>`<span class=
 const msg=encodeURIComponent("Hey, about your birthday at FIVE: ");
 document.getElementById("wa").href=`https://wa.me/${CONFIG.phone}?text=${msg}`;
 document.getElementById("sms").href=`sms:+${CONFIG.phone}&body=${msg}`;
-document.getElementById("sleep-wa").href=`https://wa.me/${CONFIG.phone}?text=${encodeURIComponent("Hey! Count me in for the sleepover at FIVE.")}`;
+document.getElementById("sleep-wa").href=`https://wa.me/${CONFIG.phone}?text=${encodeURIComponent("Hey! Count me in for the sleepover.")}`;
 
 const cEl=document.getElementById("count"),t0=new Date(CONFIG.start).getTime();
 function tick(){
