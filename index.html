@@ -54,7 +54,7 @@ body{-webkit-user-select:none;user-select:none}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,106,61,.7)}70%,100%{box-shadow:0 0 0 10px rgba(255,106,61,0)}}
 
 /* hero */
-.hero{position:relative;height:100svh;min-height:640px;overflow:hidden}
+.hero{position:relative;height:100vh;height:100svh;min-height:640px;overflow:hidden}
 .hero .bg{position:absolute;inset:0;animation:drift 22s ease-in-out infinite alternate}
 .hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,42,51,.35),rgba(10,42,51,0) 30%,rgba(10,42,51,.25) 60%,var(--petrol) 100%)}
 @keyframes drift{from{transform:scale(1.08)}to{transform:scale(1.22) translateY(-2%)}}
@@ -63,14 +63,14 @@ body{-webkit-user-select:none;user-select:none}
 @keyframes rise{from{opacity:0;transform:translate(-50%,-30%) scale(.9)}}
 .hero .tape.t1{--r:-6deg;top:59%}
 .hero .tape.t2{--r:4deg;top:69%}
-.hero .who{position:absolute;z-index:5;left:22px;right:22px;bottom:calc(5svh + env(safe-area-inset-bottom))}
+.hero .who{position:absolute;z-index:5;left:22px;right:22px;bottom:calc(5vh + env(safe-area-inset-bottom));bottom:calc(5svh + env(safe-area-inset-bottom))}
 .who small{display:block;font-size:13px;color:rgba(247,243,234,.75);margin-bottom:6px}
 .who h1{font-family:"Bodoni Moda",serif;font-weight:500;font-size:44px;line-height:.95}
 .hero .chip.c1{top:calc(20px + env(safe-area-inset-top));right:22px;align-items:flex-end;text-align:right}
 .hero .chip.c2{top:calc(20px + env(safe-area-inset-top));left:22px}
 .hero .chip.c1,.hero .chip.c2{min-width:128px;box-sizing:border-box}
 html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
-.badge{position:absolute;z-index:6;right:16px;bottom:calc(4svh + env(safe-area-inset-bottom));width:104px;height:104px}
+.badge{position:absolute;z-index:6;right:16px;bottom:calc(4vh + env(safe-area-inset-bottom));bottom:calc(4svh + env(safe-area-inset-bottom));width:104px;height:104px}
 .badge svg{width:100%;height:100%;animation:spin 14s linear infinite}
 .badge text{font-size:10.2px;letter-spacing:.18em;fill:var(--foam);font-family:Archivo;font-weight:600}
 .badge .core{position:absolute;inset:30px;border-radius:50%;background:var(--coral);display:grid;place-items:center;color:var(--petrol);font-family:"Bodoni Moda",serif;font-style:italic;font-size:22px}
@@ -88,15 +88,15 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 #count i{font-style:normal;font-family:Archivo;font-size:13px;color:rgba(247,243,234,.55);margin:0 10px 0 3px}
 
 /* horizontal timeline */
-.hwrap{position:relative;height:400svh}
-.sticky{position:sticky;top:0;height:100svh;overflow:hidden}
+.hwrap{position:relative;height:400vh;height:400svh}
+.sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .rail{display:flex;height:100%;width:400vw;will-change:transform}
 .panel{position:relative;width:100vw;height:100%;flex:none;overflow:hidden}
-.panel .ph{position:absolute;inset:7svh 0 34svh 12vw;border-radius:0 0 0 160px;overflow:hidden}
+.panel .ph{position:absolute;inset:7vh 0 34vh 12vw;inset:7svh 0 34svh 12vw;border-radius:0 0 0 160px;overflow:hidden}
 .panel .ph img{transform:scale(1.15)}
-.panel .time{position:absolute;z-index:3;left:14px;top:56svh;font-family:"Bodoni Moda",serif;font-size:min(34vw,140px);line-height:.8;letter-spacing:-.04em;color:var(--sand);text-shadow:0 6px 30px rgba(10,42,51,.55);will-change:transform}
+.panel .time{position:absolute;z-index:3;left:14px;top:56vh;top:56svh;font-family:"Bodoni Moda",serif;font-size:min(34vw,140px);line-height:.8;letter-spacing:-.04em;color:var(--sand);text-shadow:0 6px 30px rgba(10,42,51,.55);will-change:transform}
 .panel .time.fill{color:var(--sand);-webkit-text-stroke:0}
-.panel .txt{position:absolute;z-index:4;left:22px;right:22px;bottom:calc(5svh + env(safe-area-inset-bottom))}
+.panel .txt{position:absolute;z-index:4;left:22px;right:22px;bottom:calc(5vh + env(safe-area-inset-bottom));bottom:calc(5svh + env(safe-area-inset-bottom))}
 .panel .txt small{display:flex;align-items:center;font-size:12px;color:var(--coral);margin-bottom:8px;font-weight:600}
 .panel h3{font-family:"Bodoni Moda",serif;font-weight:500;font-size:36px;line-height:1.05;margin-bottom:10px}
 .panel p{font-size:16px;line-height:1.45;color:rgba(247,243,234,.82);max-width:30ch}
@@ -104,8 +104,8 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 .panel.cake .time{color:var(--petrol);text-shadow:none}
 .panel.cake p{color:rgba(10,42,51,.8)}
 .panel.cake .txt small{color:var(--petrol)}
-.panel.cake .sun{position:absolute;right:-30vw;top:6svh;width:95vw;height:95vw;border-radius:50%;background:radial-gradient(circle at 40% 40%,#FFD2A8,#FF8A5B 60%,transparent 61%)}
-.panel.cake .run-in{position:absolute;left:0;right:0;top:30svh;overflow:hidden;font-family:"Bodoni Moda",serif;font-style:italic;font-size:88px;color:transparent;-webkit-text-stroke:1px rgba(10,42,51,.55)}
+.panel.cake .sun{position:absolute;right:-30vw;top:6vh;top:6svh;width:95vw;height:95vw;border-radius:50%;background:radial-gradient(circle at 40% 40%,#FFD2A8,#FF8A5B 60%,transparent 61%)}
+.panel.cake .run-in{position:absolute;left:0;right:0;top:30vh;top:30svh;overflow:hidden;font-family:"Bodoni Moda",serif;font-style:italic;font-size:88px;color:transparent;-webkit-text-stroke:1px rgba(10,42,51,.55)}
 .progress{position:absolute;z-index:8;left:22px;right:22px;top:calc(env(safe-area-inset-top) + 14px);display:flex;gap:6px}
 .progress i{flex:1;height:2px;background:rgba(247,243,234,.25);overflow:hidden}
 .progress i b{display:block;height:100%;width:100%;background:var(--foam);transform-origin:left;transform:scaleX(0)}
@@ -178,7 +178,7 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 .ring:active .mid{transform:scale(.92)}
 .ring .mid svg{width:46px;height:46px;fill:var(--petrol)}
 footer{padding:20px 22px 50px;font-size:11px;line-height:1.5;color:rgba(247,243,234,.45)}
-@media (prefers-reduced-motion:reduce){.run,.badge svg,.ring>svg,.hero .bg,.big17,.dot{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -190,11 +190,11 @@ footer{padding:20px 22px 50px;font-size:11px;line-height:1.5;color:rgba(247,243,
   <div class="chip c2"><span>Venue</span><b>FIVE Palm</b></div>
   <div class="tape coral t1" aria-hidden="true"><div class="run" style="--dur:22s"><span>Meet 3 pm <i class="star"></i> Cake 8 pm <i class="star"></i> FIVE Palm Jumeirah <i class="star"></i> Sunday 20 December <i class="star"></i></span><span>Meet 3 pm <i class="star"></i> Cake 8 pm <i class="star"></i> FIVE Palm Jumeirah <i class="star"></i> Sunday 20 December <i class="star"></i></span></div></div>
   <div class="tape glass t2" aria-hidden="true"><div class="run rev" style="--dur:30s"><span>Pool <i class="star"></i> Beach <i class="star"></i> Sunset <i class="star"></i> Marina skyline <i class="star"></i> Cake <i class="star"></i></span><span>Pool <i class="star"></i> Beach <i class="star"></i> Sunset <i class="star"></i> Marina skyline <i class="star"></i> Cake <i class="star"></i></span></div></div>
-  <div class="who"><small>Turning seventeen</small><h1 data-name></h1></div>
+  <div class="who"><small>Turning seventeen</small><h1 data-name>Adam Ragy</h1></div>
 </header>
 
 <section class="intro">
-  <p><span data-first></span> is turning seventeen. We're spending the whole day on the Palm, from <em>pool</em> to <em>sunset</em> to <em>cake</em>.</p>
+  <p><span data-first>Adam</span> is turning seventeen. We're spending the whole day on the Palm, from <em>pool</em> to <em>sunset</em> to <em>cake</em>.</p>
   <dl class="meta">
     <div><dt>Meet</dt><dd>3:00 pm</dd></div>
     <div><dt>Cake</dt><dd>8:00 pm</dd></div>
@@ -213,19 +213,19 @@ footer{padding:20px 22px 50px;font-size:11px;line-height:1.5;color:rgba(247,243,
       <article class="panel">
         <div class="ph"><img src="https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2025/03/Beach-by-FIVE-2-768x685.jpg" alt="FIVE Palm Jumeirah building and beach"></div>
         <div class="time" data-x=".35">15:00</div>
-        <div class="chip" style="right:24px;top:11svh" data-x="-.25"><span>Meet at</span><b>Reception</b></div>
+        <div class="chip" style="right:24px;top:11vh;top:11svh" data-x="-.25"><span>Meet at</span><b>Reception</b></div>
         <div class="txt"><small><i class="dot"></i>Part one</small><h3>Arrive at FIVE</h3><p>Get dropped at the entrance and meet us at reception. Message Adam if you can't find us.</p></div>
       </article>
       <article class="panel">
         <div class="ph"><img src="https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2024/09/01-min-768x512.jpg" alt="Beach by FIVE cabanas"></div>
         <div class="time" data-x=".35">16:00</div>
-        <div class="chip sand" style="right:24px;top:11svh" data-x="-.25"><span>Private beach</span><b>150 m of sand</b></div>
+        <div class="chip sand" style="right:24px;top:11vh;top:11svh" data-x="-.25"><span>Private beach</span><b>150 m of sand</b></div>
         <div class="txt"><small><i class="dot"></i>Part two</small><h3>Pool and beach</h3><p>The Social Pool, the Beach Pool by FIVE and the beach. Swim, sun, repeat.</p></div>
       </article>
       <article class="panel">
         <div class="ph"><img loading="lazy" src="https://images.pexels.com/photos/21856248/pexels-photo-21856248.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="The Palm at golden hour"></div>
         <div class="time" data-x=".35">17:45</div>
-        <div class="chip" style="right:24px;top:11svh" data-x="-.25"><span>Golden hour</span><b>Photos</b></div>
+        <div class="chip" style="right:24px;top:11vh;top:11svh" data-x="-.25"><span>Golden hour</span><b>Photos</b></div>
         <div class="txt"><small><i class="dot"></i>Part three</small><h3>Sunset</h3><p>The sun drops behind the Marina skyline across the water. Best light of the day.</p></div>
       </article>
       <article class="panel cake">
@@ -244,7 +244,6 @@ footer{padding:20px 22px 50px;font-size:11px;line-height:1.5;color:rgba(247,243,
     <div class="p1" data-speed=".06"><img loading="lazy" src="https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2025/03/Water-Sports.jpg" alt="The beach in front of FIVE Palm Jumeirah"></div>
     <div class="vert" aria-hidden="true">FIVE PALM JUMEIRAH</div>
     <div class="p2" data-speed="-.08"><img loading="lazy" src="https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2024/09/03-min-1-768x512.jpg" alt="Dubai Marina skyline from FIVE"></div>
-    <div class="chip b" data-speed="-.3"><span>The beach</span><b>Right outside</b></div>
   </div>
   <div class="facts">
     <div class="fact">
@@ -329,7 +328,7 @@ function tick(){
 tick();setInterval(tick,1000);
 
 /* motion: parallax labels, sideways timeline, running labels lean with scroll speed */
-const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reduce=false; /* same motion on every phone, by request */
 const par=[...document.querySelectorAll("[data-speed]")];
 const hw=document.querySelector(".hwrap"),rail=document.querySelector(".rail"),bars=[...document.querySelectorAll(".progress b")];
 const xs=[...document.querySelectorAll("[data-x]")],drift=[...document.querySelectorAll("[data-drift]")];
