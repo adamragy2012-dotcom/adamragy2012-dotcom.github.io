@@ -58,6 +58,8 @@ body{-webkit-user-select:none;user-select:none}
 .hero .bg{position:absolute;inset:0;animation:drift 22s ease-in-out infinite alternate}
 .hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,42,51,.35),rgba(10,42,51,0) 30%,rgba(10,42,51,.25) 60%,var(--petrol) 100%)}
 @keyframes drift{from{transform:scale(1.08)}to{transform:scale(1.22) translateY(-2%)}}
+.hero .bg img{animation:intro 3.2s cubic-bezier(.16,.8,.24,1) both;will-change:transform}
+@keyframes intro{from{transform:scale(1.45);filter:brightness(.75)}to{transform:scale(1);filter:none}}
 .ghostword{position:absolute;top:17%;left:0;z-index:2;font-family:"Bodoni Moda",serif;font-size:130px;line-height:1;color:transparent;-webkit-text-stroke:1.2px rgba(247,243,234,.7)}
 .big17{position:absolute;z-index:3;left:50%;top:42%;transform:translate(-50%,-50%);font-family:"Bodoni Moda",serif;font-style:italic;font-weight:500;font-size:min(72vw,400px);line-height:.8;letter-spacing:-.04em;background:linear-gradient(180deg,#FFF6E4 10%,var(--sand) 50%,var(--coral) 120%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 18px 40px rgba(10,42,51,.45));animation:rise 1.6s cubic-bezier(.2,.8,.2,1) both}
 @keyframes rise{from{opacity:0;transform:translate(-50%,-30%) scale(.9)}}
